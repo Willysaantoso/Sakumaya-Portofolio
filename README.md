@@ -61,7 +61,7 @@ Sebelum masuk ke tahap visualisasi, saya melakukan empat tahap pemrosesan pada f
 
 ## Tautan Dashboard & Diskusi
 
-* **Dashboard Interaktif (Google Looker Studio):** [Tempel Tautan Publik Looker Studio Kamu di Sini]
+* **Dashboard Interaktif (Google Looker Studio):** [https://datastudio.google.com/reporting/fe1901ce-7879-4c74-93eb-6077929f9428]
 * **Studi Kasus & Diskusi (LinkedIn):** [Tempel Tautan Postingan LinkedIn Kamu di Sini]
 
 ---
